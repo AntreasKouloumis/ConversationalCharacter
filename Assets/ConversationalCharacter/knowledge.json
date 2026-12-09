@@ -1,0 +1,212 @@
+{
+  "entries": [
+    {
+      "keywords": ["cradle", "lab", "what is", "academy"],
+      "text": "Cradle is a research and development lab that builds AI, XR and game technology for real partners. It is part of the Academy for AI, Games and Media at Breda University of Applied Sciences (BUas)."
+    },
+    {
+      "keywords": ["cradle", "build", "make", "develop", "technology", "technologies"],
+      "text": "Cradle combines AI, VR, AR, motion capture and game technology with creative design and storytelling to build serious games, applications and digital twins. It brings together students, researchers and industry professionals."
+    },
+    {
+      "keywords": ["professor", "professorship", "research"],
+      "text": "Cradle projects support research in digital media, entertainment games, serious games for society, and data science and AI, through four professorships: Digital Media Concepts; Creative and Entertainment Games; Serious Games, Innovation and Society; and Applied Data Science and Artificial Intelligence."
+    },
+    {
+      "keywords": ["fund", "funding", "funded", "partner", "partners", "grant"],
+      "text": "Most Cradle projects are built with external partners and funded by national or EU research grants and by project-based contracts."
+    },
+    {
+      "keywords": ["domain", "domains", "projects", "kind of projects"],
+      "text": "Cradle works across media, animation, mixed reality, entertainment games, digital twins, and applied and serious games."
+    },
+    {
+      "keywords": ["digital twin", "ocean", "msp", "spatial", "planning", "iliad"],
+      "text": "Cradle builds interactive digital twins that help people plan space and make complex decisions, including a digital twin of the ocean. These projects are called MSP Challenge and ILIAD, the ocean twin being ILIAD."
+    },
+    {
+      "keywords": ["virtual human", "humboldt", "urban"],
+      "text": "Cradle puts a conversational virtual human on top of urban digital twins, using generative AI, voice cloning, photogrammetry and retrieval-augmented generation so people can explore planning data just by talking. This project is called HUMBOLDT."
+    },
+    {
+      "keywords": ["virtual human", "hana", "news anchor", "experiment"],
+      "text": "Cradle built a virtual human for research experiments on mimicry and synchrony with VU Amsterdam and Tilburg University, called Hana, and an AI-driven virtual news anchor for the RegioDeal project."
+    },
+    {
+      "keywords": ["facility", "facilities", "stage", "mocap", "photogrammetry"],
+      "text": "BUas has a motion capture studio, a photogrammetry studio, an XR Lab, an XR Stage and the Cradle lab itself."
+    },
+    {
+      "keywords": ["breda", "buas", "university", "campus", "joey", "kevin", "coordinator"],
+      "text": "Breda University of Applied Sciences is a small-scale international university on a green campus near the centre of Breda. At Cradle, Joey Relouw is coordinator and art lead and Kevin Hutchinson is coordinator and game programmer."
+    },
+
+    {
+      "keywords": ["job", "role", "position", "vacancy", "title", "fte", "instructor"],
+      "text": "Cradle has an open position for a gameplay programmer at 0.8 to 1 FTE, working mainly for Cradle. The official job title is Instructor."
+    },
+    {
+      "keywords": ["job", "responsibilities", "gameplay"],
+      "text": "The gameplay programmer builds and maintains gameplay systems and mechanics, together with designers, artists and other programmers."
+    },
+    {
+      "keywords": ["tasks", "activities", "day to day", "present", "document"],
+      "text": "The role covers writing clean, maintainable code, debugging and optimising across platforms, brainstorming, documenting systems, staying up to date with game technology, and presenting and demonstrating work to external partners."
+    },
+    {
+      "keywords": ["requirement", "requirements", "degree", "engine", "unity", "unreal"],
+      "text": "The vacancy asks for a relevant bachelor's degree, experience as a gameplay programmer or similar, and experience with game engines such as Unity or Unreal Engine."
+    },
+    {
+      "keywords": ["skills", "c#", "c++", "networking", "ui", "ux", "animation"],
+      "text": "The vacancy asks for strong C++ and/or C#, and broad knowledge of networked systems, UI and UX implementation, and animation."
+    },
+    {
+      "keywords": ["agile", "fibery", "git", "perforce", "english", "small team"],
+      "text": "The vacancy asks for familiarity with agile development, Fibery and version control such as Git or Perforce, a team-oriented and proactive attitude in a small team, and excellent English."
+    },
+    {
+      "keywords": ["salary", "pay", "scale", "wage"],
+      "text": "The salary is scale 9 of the cao-hbo, from 3,667.97 to 5,154.67 euros gross per month for full-time employment."
+    },
+    {
+      "keywords": ["benefit", "benefits", "bonus", "holiday", "pension"],
+      "text": "Benefits include an 8.3 percent end-of-year bonus, 8 percent holiday allowance, ABP pension, almost 11 weeks of holiday, reimbursed public transport, a health insurance contribution, partial working from home and yearly development hours."
+    },
+    {
+      "keywords": ["contract", "permanent", "vog"],
+      "text": "The position starts with a one-year contract that can be converted to an indefinite one. A certificate of good conduct, the VOG, is required before starting."
+    },
+    {
+      "keywords": ["deadline", "apply", "application", "contact"],
+      "text": "Applications for the vacancy close on 26 October 2026, with a reply within two weeks of the closing date. Joey Relouw answers questions about the job."
+    },
+
+    {
+      "keywords": ["antreas", "andreas", "anti", "kouloumis", "who is", "tell me about", "pitch", "introduce", "background", "experience"],
+      "text": "Antreas Kouloumis is a VR specialist with six years of experience, building and shipping in C# and Unity on Quest headsets, with Captury Live for markerless full-body motion capture and Photon and LiteNetLib for networking and multiplayer. At PWXR he builds controllerless full-body VR games where up to 8 players share one arena, played every week by groups of up to 25 people in The Hague and at events. At Beyond Sports he turned live NHL and NFL tracking data into animated broadcasts and brought the commentators into the cartoon world as face-tracked avatars. Before that, at STARK, he built multiplayer VR and AR safety training for industry. Motion capture, multiplayer XR and serious games for real partners is exactly what Cradle builds."
+    },
+    {
+      "keywords": ["pwxr", "current job", "exergame", "esports", "nxtfit", "hague", "full body", "controllerless"],
+      "text": "Since January 2025 Antreas builds controllerless full-body VR games on Quest 3 at PWXR. Players wear only a headset while cameras track their whole body, so they run, jump and punch in a shared virtual arena. The games run every week at theNXTfit in The Hague and at events, with 5 or more sessions a week of up to 25 people. The titles are Active Esports Arena, eXeRBeast and Mirror Wall."
+    },
+    {
+      "keywords": ["setup", "architecture", "captury", "tracking", "server", "litenetlib", "network", "calibration", "multiplayer"],
+      "text": "At PWXR Antreas works on a networked setup where Captury Live markerless tracking streams full skeletons into Unity, an authoritative Unity server on the venue network replicates game state over LiteNetLib to every headset, operator tablet and spectator screen, and each headset is calibrated to the physical tracking space so players see each other exactly where they stand."
+    },
+    {
+      "keywords": ["remote", "cross venue", "two cities", "cloud", "culemborg", "online"],
+      "text": "Antreas's team at PWXR ran live full-body VR matches between two cities, The Hague and Culemborg: each venue had its own Captury tracking, one cloud server pulled in both skeleton streams, and all headsets connected to it over LiteNetLib. It felt as good as playing in the same room."
+    },
+    {
+      "keywords": ["game modes", "modes", "refactor", "free for all", "players", "teams", "matchmaking", "active esports arena"],
+      "text": "Antreas rebuilt the game mode system so a mode is data instead of hardcoded branches. Groups of any size can now play: 1v1, 2v2, and new 3 and 4 player free-for-all, scaling up to 8 players and 4 teams. Before this, a group of three meant improvising at the venue. This was for Active Esports Arena, PWXR's full-body VR competitive exergame."
+    },
+    {
+      "keywords": ["exerbeast", "redesign", "game design", "prototype"],
+      "text": "Antreas took a full-body VR arena game from a working prototype that players found confusing to an intuitive game, redesigning it from the ground up and building every feature himself. Players now fight to hold the most platforms, first to five, play drums to the beat, and break out of cages when knocked out. A short tutorial is enough, with no verbal explanation needed. The game is called eXeRBeast."
+    },
+    {
+      "keywords": ["exerbeast", "progression", "rewards", "economy", "balancing", "tuning", "traps", "power-ups"],
+      "text": "Antreas designed and tuned the rewards and punishments in a full-body VR arena game: each platform can spawn traps, cannons, power-ups or drums, and he playtested and balanced their percentages extensively to get the right feel, while coordinating artists on the models and animations. The game is eXeRBeast."
+    },
+    {
+      "keywords": ["mirror wall", "reaction game", "buttons", "physical"],
+      "text": "Antreas designed a physical 1v1 reaction game where two opponents face each other through a transparent wall and race to hit light-up buttons spread at different heights. It runs weekly at theNXTfit in The Hague. It is called Mirror Wall."
+    },
+    {
+      "keywords": ["beyond sports", "nhl", "nfl", "simpsons", "big city greens", "warner bros", "broadcast", "sports", "cartoon"],
+      "text": "In 2024 Antreas was a Unity Developer at Beyond Sports, which turns real tracking data from live NHL and NFL games into animated broadcasts, for example a real game played out by The Simpsons or Big City Greens characters. He built player selection, ball selection and camera transitions, and owned smaller projects and internal tools."
+    },
+    {
+      "keywords": ["beyond sports", "commentators", "commentator", "avatar", "face tracking", "vr tracking"],
+      "text": "At Beyond Sports Antreas brought the live commentators into the cartoon broadcast as animated avatars, using VR tracking so their faces moved the same way as their real faces while they commentated."
+    },
+    {
+      "keywords": ["stark", "safety", "training", "serious game", "duolingo", "progression", "leaderboards", "app"],
+      "text": "From 2020 to 2023 Antreas built serious games for workplace safety at STARK: VR and AR training modules and a gamified, Duolingo-style training app with 30 to 40 modules, badges, achievements, progression and leaderboards."
+    },
+    {
+      "keywords": ["stark", "vr", "ar", "multiplayer", "colocation", "enercon", "wind turbine", "anchors", "hazard"],
+      "text": "At STARK Antreas built colocated multiplayer VR safety scenarios with up to 8 headsets sharing one room, a full wind turbine generator dry ice cleaning procedure in VR for Enercon, and AR apps including hazard reports pinned to real-world locations with cloud anchors, viewable in AR or from a top-down worksite map."
+    },
+    {
+      "keywords": ["mentor", "mentoring", "junior", "intern", "students", "lead", "documentation"],
+      "text": "Antreas has mentored junior developers and interns at PWXR, Beyond Sports and STARK, interviews entry-level candidates, and writes design docs, diagrams and flow charts that others build from."
+    },
+    {
+      "keywords": ["client", "partners", "demo", "present", "presenting", "events", "sales"],
+      "text": "Antreas is client-facing: he demos full-body VR at events, explains the tracking technology to leads and closes deals for one-off events, longer programs and custom simulations at PWXR. At STARK he demoed VR and AR training to clients."
+    },
+    {
+      "keywords": ["stack", "tools", "skills", "unity", "addressables", "unitask", "openxr", "photon", "shader"],
+      "text": "Antreas's toolkit includes Unity with URP and HDRP, Shader Graph, Addressables, UniTask, Zenject and VContainer, Photon PUN, LiteNetLib, OpenXR, XR Interaction Toolkit, Meta XR SDK, MRTK, ARCore, unit testing and Azure DevOps."
+    },
+    {
+      "keywords": ["performance", "optimisation", "optimization", "profiling", "profiler", "memory"],
+      "text": "Antreas keeps standalone VR smooth with the Unity Profiler, Memory Profiler and Frame Debugger: hunting per-frame allocations, object pooling, Addressables for memory and load times, occlusion culling, and Vulkan and OpenGL ES tuning on Quest."
+    },
+    {
+      "keywords": ["clean code", "solid", "dependency injection", "architecture", "localisation", "localization"],
+      "text": "Antreas builds maintainable architecture with SOLID, dependency injection, split assembly definitions, custom editor tools and internal UPM packages. He built a localisation system where JSON language packs sync to clients, so adding a new language needs no rebuild."
+    },
+
+    {
+      "keywords": ["antreas", "interview", "interviewing", "applying", "applied"],
+      "text": "Besides his current work at PWXR, Antreas is also interviewing for the gameplay programmer position at Cradle, the R&D lab of Breda University of Applied Sciences."
+    },
+    {
+      "keywords": ["why cradle", "why", "motivation", "interested"],
+      "text": "Antreas wants to join Cradle for the variety: serious games, motion capture, XR, AI and digital twins for real partners is the work he has been doing, now with more range. He enjoys small teams with artists and designers, working with partners, and mentoring students."
+    },
+    {
+      "keywords": ["best candidate", "why hire", "fit", "pitch", "should we hire"],
+      "text": "Antreas is the best candidate for this position because he has already shipped every part of the vacancy in production: Unity and C# gameplay, networked multiplayer for up to 8 players, full-body motion capture driving avatars, VR, AR and serious games, presenting to external partners, and mentoring juniors and interns at three companies."
+    },
+    {
+      "keywords": ["best candidate", "small team", "initiative", "ownership"],
+      "text": "Antreas thrives in the small, proactive team Cradle describes: he took a full-body VR arena game from a confusing prototype to pre-release on his own, designing, building and playtesting every mechanic while coordinating artists, and he handles requirements and planning directly with clients."
+    },
+    {
+      "keywords": ["best candidate", "learns", "ai", "fast", "initiative"],
+      "text": "Antreas learns fast and takes initiative: to prepare for Cradle's AI and virtual human work, he built a voice-driven virtual human with streaming replies, retrieval, tool calling, lip sync and an Android build, within a week next to his full-time job. That is this demo, the Conversational Character demo."
+    },
+    {
+      "keywords": ["questions", "ask them", "ask the interviewers", "any questions", "questions for"],
+      "text": "When asked what questions Antreas has for the interviewers, the answer is to ask them what the next steps of the interview process are."
+    },
+
+    {
+      "keywords": ["demo", "conversational character", "cradle demo", "character demo", "who are you", "what are you", "this app", "built you", "made you"],
+      "text": "You are talking to a voice-driven virtual human that Antreas built in Unity to explore the kind of AI-driven virtual humans Cradle works on. You speak to her and she answers out loud with a moving mouth. It is called the Conversational Character demo, or the Cradle demo."
+    },
+    {
+      "keywords": ["conversational character", "cradle demo", "how does it work", "pipeline", "speech to text", "text to speech", "llm"],
+      "text": "The demo works in three steps: the microphone recording goes to OpenAI speech-to-text, the transcript and the relevant knowledge go to a GPT model, and the reply is spoken with OpenAI text-to-speech using a warm voice with tone instructions."
+    },
+    {
+      "keywords": ["conversational character", "cradle demo", "streaming", "latency", "faster", "speed", "seconds"],
+      "text": "Antreas measured latency per stage and streamed the model's reply into text-to-speech sentence by sentence, starting the first chunk at a comma. That cut the time from transcript to first audio from 4.6 seconds to 2.9 seconds."
+    },
+    {
+      "keywords": ["conversational character", "cradle demo", "lip sync", "lipsync", "mouth", "animation", "thinking"],
+      "text": "Her lips are driven in real time by analysing the playing audio and moving the mouth blendshapes, using uLipSync. While she is thinking, a procedural head pose makes her look up and tilt her head, so waiting feels natural."
+    },
+    {
+      "keywords": ["conversational character", "cradle demo", "rag", "retrieval", "embeddings", "knowledge", "know"],
+      "text": "Her answers are grounded in real data through retrieval-augmented generation: this knowledge base is embedded with OpenAI embeddings, each question is matched by meaning using cosine similarity, and the closest facts are added to the prompt."
+    },
+    {
+      "keywords": ["conversational character", "cradle demo", "weather", "tool", "tool calling", "function"],
+      "text": "She can answer live weather questions for any city through tool calling: the model calls a get_weather function, which Antreas implemented with the free Open-Meteo API."
+    },
+    {
+      "keywords": ["conversational character", "cradle demo", "android", "phone", "mobile", "robust", "retry", "timeout"],
+      "text": "The demo runs on Android with a hold-to-talk button and on-screen subtitles. Every request has timeouts and automatic retries, after Antreas found the speech endpoint occasionally stalling."
+    },
+    {
+      "keywords": ["conversational character", "cradle demo", "improve", "production", "future"],
+      "text": "For production, Antreas would stream the speech audio itself to cut latency further, route API calls through a server so no keys ship in the app, and try speech-to-speech models for even faster replies."
+    }
+  ]
+}

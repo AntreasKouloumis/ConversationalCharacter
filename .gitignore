@@ -1,0 +1,28 @@
+# Unity
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/.utmp/
+
+# IDE
+.idea/
+.vs/
+*.csproj
+*.sln
+*.user
+*.suo
+
+# uLipSync sample (includes the Unity-chan model), import it from the Package Manager
+/Assets/Samples/
+/Assets/Samples.meta
+
+# OS
+.DS_Store
+Thumbs.db
+*.apk
+*.aab
